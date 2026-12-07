@@ -4,7 +4,7 @@ import { useEffect } from "react";
 function About() {
     // update the browser tab title when this page loads
     useEffect(() => {
-        document.title = "Chiboub Web Solutions | About";
+        document.title = "Yasmine's Yappy Cat | ITIS 3135 | About";
     }, []);
 
     return (
@@ -25,6 +25,14 @@ function About() {
                     </p>
 
                 </section>
+
+
+                <figure className="mascot-figure">
+                    <img src="images/yappy_cat_pixel.png" width="156" height="108"
+                        alt="Pixel-art Yappy Cat, an orange cat with a little speech bubble" />
+                    <figcaption className="pixel-caption">Yappy Cat, the mascot of this course site.</figcaption>
+                </figure>
+
 
 
                 <section className="content-panel">
@@ -61,7 +69,7 @@ function About() {
 
                         <div className="card-top">
                             <span>TOOLS</span>
-                            <b>01</b>
+                            <strong>01</strong>
                         </div>
 
                         <h3>The Tools the Course Uses</h3>
@@ -82,7 +90,7 @@ function About() {
 
                         <div className="card-top">
                             <span>PROJECTS</span>
-                            <b>02</b>
+                            <strong>02</strong>
                         </div>
 
                         <h3>The Sites Students Will Build</h3>

@@ -18,4 +18,3 @@ npm run build    # makes the dist/ folder to deploy
 ```
 
 Designed and built by Yasmine Chiboub (Chiboub Web Solutions).
-# itis3135-react

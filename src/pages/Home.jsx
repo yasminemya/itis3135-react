@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 function Home() {
     // update the browser tab title when this page loads
     useEffect(() => {
-        document.title = "Chiboub Web Solutions | Home";
+        document.title = "Yasmine's Yappy Cat | ITIS 3135 | Home";
     }, []);
 
     // the HTML/CSS/JS tags float a little toward the mouse (same as scripts/script.js)
@@ -41,11 +41,11 @@ function Home() {
                         WELCOME TO MY SITE
                     </div>
 
-                    <h2>
-                        Building things{" "}
-                        <span>one pixel</span>{" "}
-                        at a time.
-                    </h2>
+                    <h3>
+                        Building Things{" "}
+                        <span>One Pixel</span>{" "}
+                        at a Time.
+                    </h3>
 
                     <p>
                         Welcome to my ITIS 3135 website. I'm Yasmine Chiboub,
@@ -84,9 +84,9 @@ function Home() {
                             <div className="pixel-computer">
                                 <div className="monitor">
                                     <div className="screen-code">
-                                        <i></i>
-                                        <i></i>
-                                        <i></i>
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
                                     </div>
                                 </div>
 
@@ -114,6 +114,13 @@ function Home() {
                 </div>
 
             </section>
+
+
+            <figure className="mascot-figure">
+                <img src="images/yappy_cat_pixel.png" width="156" height="108"
+                        alt="Pixel-art Yappy Cat, an orange cat with a little speech bubble" />
+                <figcaption className="pixel-caption">Meet Yappy Cat, my mascot.</figcaption>
+            </figure>
 
             <section className="intro-cards">
 

@@ -4,7 +4,7 @@ import { useEffect } from "react";
 function Contract() {
     // update the browser tab title when this page loads
     useEffect(() => {
-        document.title = "Chiboub Web Solutions | Contract";
+        document.title = "Yasmine's Yappy Cat | ITIS 3135 | Course Contract";
     }, []);
 
     return (
@@ -25,6 +25,14 @@ function Contract() {
                     </p>
 
                 </section>
+
+
+                <figure className="mascot-figure">
+                    <img src="images/yappy_cat_pixel.png" width="156" height="108"
+                        alt="Pixel-art Yappy Cat, an orange cat with a little speech bubble" />
+                    <figcaption className="pixel-caption">Yappy Cat, witness to this contract.</figcaption>
+                </figure>
+
 
 
                 <section className="content-panel">

@@ -29,13 +29,13 @@ function Footer() {
                 ■ ■ ■ ■
             </div>
 
-            <p>Chiboub Web Solutions © 2026</p>
+            <p>Chiboub Web Solutions ©2026</p>
 
             <div className="footer-links">
                 {/* link | link | link ... (same markup as the course site) */}
                 {footerLinks.map((link, index) => (
                     <Fragment key={link.label}>
-                        {index > 0 && <span>|</span>}
+                        {index > 0 && <> <span>|</span> </>}
                         <a href={link.url}>{link.label}</a>
                     </Fragment>
                 ))}

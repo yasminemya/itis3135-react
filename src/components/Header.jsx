@@ -13,7 +13,7 @@ function Header() {
     return (
         <header className="site-header">
 
-            <h1 className="site-title">Yasmine's Pixel | ITIS 3135</h1>
+            <h1 className="site-title">Yasmine's Yappy Cat | ITIS 3135</h1>
 
             <div className="brand">
 
@@ -49,7 +49,7 @@ function Header() {
             </nav>
 
             <p className="site-tagline">
-                <em>"Building things one pixel at a time."</em>
+                <em>Building things one pixel at a time.</em>
             </p>
 
         </header>

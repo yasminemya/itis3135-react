@@ -4,7 +4,7 @@ import { useEffect } from "react";
 function Introduction() {
     // update the browser tab title when this page loads
     useEffect(() => {
-        document.title = "Chiboub Web Solutions | Introduction";
+        document.title = "Yasmine's Yappy Cat | ITIS 3135 | Introduction";
     }, []);
 
     return (
